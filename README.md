@@ -1,3 +1,5 @@
+
+
 Go-Redisbayes
 =============
 
@@ -32,7 +34,7 @@ Basic Usage
     )
     
     // you should add a config file config.yaml in your working dir
-    // this will be changed to use the default config if not provided
+    // the program will exit if this file is missing
     func main() {
     	redisbayes.Train("good", "sunshine drugs love sex lobster sloth")
     	redisbayes.Train("bad", "fear death horror government zombie god")
